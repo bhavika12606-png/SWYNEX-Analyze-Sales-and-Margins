@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Dataset should load successfully,Dataset loaded successfully with 525 rows and 8 columns,PASS,"Terminal output showing Dataset Shape (525, 8)"
+T02,Missing or empty input,Missing values should be handled during data cleaning,10 missing unit_price values were identified. Cleaning dataset has 0 missing values,PASS,Terminal output showing missing values before and after cleaning
+T03,Constraint violation,Invalid date values shoulde be identified and handled during data cleaning,12 invalid date records were identified and handeled,PASS,"Terminal output showing Invalid Dates and Cleaned Dataset Shape (483, 8)"
